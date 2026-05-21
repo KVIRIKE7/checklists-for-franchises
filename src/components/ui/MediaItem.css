@@ -1,0 +1,39 @@
+.media-item {
+  display: flex;
+  align-items: center;
+  padding: 12px 0;
+  border-bottom: 1px solid #f0f0f0;
+  gap: 16px;
+}
+
+.media-thumbnail {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+  border-radius: 4px;
+}
+
+.media-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.media-title {
+  font-size: 15px;
+  font-weight: 500;
+  color: #212121;
+}
+
+.media-subtitle {
+  font-size: 13px;
+  color: #757575;
+}
+
+.media-checkbox {
+  width: 20px;
+  height: 20px;
+  accent-color: #E65100;
+  cursor: pointer;
+}

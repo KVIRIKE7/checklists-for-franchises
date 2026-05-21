@@ -1,0 +1,127 @@
+
+
+[
+  {
+    "id": 1,
+    "name": "Marvel Cinematic Universe",
+    "logo": "src/assets/images/mcu/mcu-main.png",
+    "description": "In 2008, Marvel launched the MCU with the movie Iron Man. Since then a team of superheroes called the Avengers has been assembled, placed under supervision, divided, reassembled, defeated. Who knows what's yet to come?",
+    "stats": [
+      { "label": "MOVIES", "value": 50 },
+      { "label": "SERIES", "value": 37 },
+      { "label": "EPISODES", "value": 599 }
+    ],
+    "color": "#1565C0",
+    "items":[]
+  },
+  {
+    "id": 2,
+    "name": "Arrowverse",
+    "logo": "src/assets/images/arrowverse/arrowverse-main.png",
+    "description": "Based on characters from the DC Comics, the Arrowverse is a television franchise taking place in a shared multiverse. The main series are Arrow, The Flash, Supergirl and Legends of Tomorrow.",
+    "stats": [
+      { "label": "MOVIES", "value": 10 },
+      { "label": "SERIES", "value": 26 },
+      { "label": "EPISODES", "value": 1573 }
+    ],
+    "color": "#E65100",
+    "items":[]
+  },
+  {
+    "id": 3,
+    "name": "X-Men Movie Universe",
+    "logo": "src/assets/images/x-men/x-men-main.png",
+    "description": "This cinematic universe is characterized by the existence of 2 alternate timelines. The concept is explained in the movie X-Men: Days of Future Past. Are you confused by the crazy X-Men movie timeline?",
+    "stats": [
+      { "label": "TIMELINES", "value": 2 },
+      { "label": "MOVIES", "value": 15 },
+      { "label": "SERIES", "value": 2 }
+    ],
+    "color": "#B71C1C",
+    "items":[]
+  },
+  {
+    "id": 4,
+    "name": "Star Wars",
+    "logo": "src/assets/images/star-wars/star-wars-main.png",
+    "description": "The American space-opera media franchise created by George Lucas. The stories take place a long time ago in a galaxy far, far away. The franchise started in 1977 with a live-action movie.",
+    "stats": [
+      { "label": "MOVIES", "value": 12 },
+      { "label": "SERIES", "value": 17 },
+      { "label": "EPISODES", "value": 447 }
+    ],
+    "color": "#424242",
+    "items": [
+    {
+      "id": 1,
+      "title": "The Phantom Menace",
+      "subtitle": "1999-05-19",
+      "thumbnail": "/src/assets/images/thumbnails/phantom-menace.png",
+      "type": "movie",
+      "releaseOrder": 1,
+      "chronologicalOrder": 1,
+      "year": "32 BBY"
+    },
+    {
+      "id": 2,
+      "title": "Attack of the Clones",
+      "subtitle": "2002-05-16",
+      "thumbnail": "/src/assets/images/thumbnails/attack-of-clones.png",
+      "type": "movie",
+      "releaseOrder": 2,
+      "chronologicalOrder": 2,
+      "year": "22 BBY"
+    },
+    {
+      "id": 3,
+      "title": "The Clone Wars",
+      "subtitle": "Season 1",
+      "thumbnail": "/src/assets/images/thumbnails/clone-wars.png",
+      "type": "series",
+      "releaseOrder": 3,
+      "chronologicalOrder": 3,
+      "year": "22 BBY"
+    },
+    {
+      "id": 4,
+      "title": "Revenge of the Sith",
+      "subtitle": "2005-05-19",
+      "thumbnail": "/src/assets/images/thumbnails/revenge-of-sith.png",
+      "type": "movie",
+      "releaseOrder": 4,
+      "chronologicalOrder": 4,
+      "year": "19 BBY"
+    },
+    {
+      "id": 5,
+      "title": "Andor",
+      "subtitle": "Season 1",
+      "thumbnail": "/src/assets/images/thumbnails/andor.png",
+      "type": "series",
+      "releaseOrder": 5,
+      "chronologicalOrder": 5,
+      "year": "5 BBY"
+    },
+    {
+      "id": 6,
+      "title": "The Mandalorian",
+      "subtitle": "Season 1",
+      "thumbnail": "/src/assets/images/thumbnails/mandalorian.png",
+      "type": "series",
+      "releaseOrder": 6,
+      "chronologicalOrder": 7,
+      "year": "9 ABY"
+    },
+    {
+      "id": 7,
+      "title": "The Force Awakens",
+      "subtitle": "2015-12-18",
+      "thumbnail": "/src/assets/images/thumbnails/force-awakens.png",
+      "type": "movie",
+      "releaseOrder": 7,
+      "chronologicalOrder": 6,
+      "year": "34 ABY"
+    }
+  ]
+  }
+]
